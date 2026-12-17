@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-labelledby="avTitle avDesc">
+  <title id="avTitle">Illustrative avatar of Priya Dharshini</title>
+  <desc id="avDesc">Stylised South Indian female researcher in a formal blazer, surrounded by holographic data rings. This is an illustration, not a photograph.</desc>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="80%">
+      <stop offset="0" stop-color="#1b2433"/>
+      <stop offset="1" stop-color="#08090D"/>
+    </radialGradient>
+    <linearGradient id="blazer" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1b2230"/>
+      <stop offset="1" stop-color="#0d1118"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#B77A55"/>
+      <stop offset="1" stop-color="#8A5A3C"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" rx="28" fill="url(#bg)"/>
+  <g opacity=".65" stroke="#68CBE7" fill="none" stroke-width="1.2">
+    <circle cx="200" cy="230" r="150" opacity=".25"/>
+    <circle cx="200" cy="230" r="120" opacity=".18" stroke-dasharray="4 8"/>
+    <path d="M40 320 C110 260 290 260 360 320" opacity=".25"/>
+    <path d="M70 170 C140 120 260 120 330 170" opacity=".22"/>
+  </g>
+  <g fill="#68CBE7" opacity=".8">
+    <circle cx="60" cy="150" r="3"/><circle cx="340" cy="200" r="2.5"/>
+    <circle cx="90" cy="360" r="2"/><circle cx="310" cy="350" r="3.5"/>
+    <circle cx="150" cy="90" r="2"/><circle cx="270" cy="80" r="2.5"/>
+  </g>
+  <ellipse cx="200" cy="468" rx="135" ry="16" fill="#000" opacity=".35"/>
+  <path d="M148 168 C140 110 170 78 200 78 C230 78 260 110 252 168 L246 242 C238 270 162 270 154 242 Z" fill="#0B0B10"/>
+  <ellipse cx="200" cy="190" rx="60" ry="76" fill="url(#skin)"/>
+  <path d="M142 170 C154 116 246 116 258 170 C242 146 158 146 142 170 Z" fill="#0B0B10"/>
+  <path d="M154 164 C170 150 230 150 246 164" fill="none" stroke="#0B0B10" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="178" cy="192" rx="5.5" ry="4" fill="#1B1310"/>
+  <ellipse cx="222" cy="192" rx="5.5" ry="4" fill="#1B1310"/>
+  <path d="M168 178 Q178 172 188 178" fill="none" stroke="#2A1A12" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M212 178 Q222 172 232 178" fill="none" stroke="#2A1A12" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M200 196 Q196 214 200 218" fill="none" stroke="#6B3F2A" stroke-width="2" stroke-linecap="round"/>
+  <path d="M184 232 Q200 244 216 232" fill="none" stroke="#7A3F38" stroke-width="3" stroke-linecap="round"/>
+  <path d="M176 264 L176 292 Q200 306 224 292 L224 264" fill="url(#skin)"/>
+  <path d="M120 430 C126 342 156 306 200 306 C244 306 274 342 280 430 Z" fill="url(#blazer)"/>
+  <path d="M178 306 L200 350 L222 306 L214 430 L186 430 Z" fill="#F5F2EC" opacity=".9"/>
+  <path d="M178 306 L200 350 L164 388 L144 360 Z" fill="#151922" stroke="#D4AF73" stroke-width="1.5"/>
+  <path d="M222 306 L200 350 L236 388 L256 360 Z" fill="#151922" stroke="#D4AF73" stroke-width="1.5"/>
+  <circle cx="153" cy="208" r="4" fill="#D4AF73"/>
+  <circle cx="247" cy="208" r="4" fill="#D4AF73"/>
+</svg>

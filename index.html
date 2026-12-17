@@ -27,6 +27,7 @@
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
     <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M10 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
     <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
@@ -370,7 +371,9 @@
                   <li>Multi-device testing.</li>
                 </ul>
               </div>
-              <button class="text-btn" type="button" data-toggle="p1" data-label="View responsibilities" aria-expanded="false" aria-controls="p1"><span class="btn-label">View responsibilities</span><svg class="icon"><use href="#i-chevron"></use></svg></button>
+              <div class="project-actions">
+                <button class="text-btn" type="button" data-toggle="p1" data-label="View responsibilities" aria-expanded="false" aria-controls="p1"><span class="btn-label">View responsibilities</span><svg class="icon"><use href="#i-chevron"></use></svg></button>
+              </div>
             </div>
           </article>
 
@@ -389,14 +392,20 @@
                   <li>End-to-end validation.</li>
                 </ul>
               </div>
-              <button class="text-btn" type="button" data-toggle="p2" data-label="View responsibilities" aria-expanded="false" aria-controls="p2"><span class="btn-label">View responsibilities</span><svg class="icon"><use href="#i-chevron"></use></svg></button>
+              <div class="project-actions">
+                <button class="text-btn" type="button" data-toggle="p2" data-label="View responsibilities" aria-expanded="false" aria-controls="p2"><span class="btn-label">View responsibilities</span><svg class="icon"><use href="#i-chevron"></use></svg></button>
+              </div>
             </div>
           </article>
         </div>
 
         <h3 class="subheading">Academic and Personal Projects</h3>
 
-        <div class="project-grid">
+        <div class="project-grid project-grid-3">
+
+          <!-- =========================================================
+               PROJECT: Wi-Fi Controlled Smart Patrolling Robot
+               ========================================================= -->
           <article class="card project-card">
             <div class="project-art academic" aria-hidden="true"><span>Illustrative preview</span></div>
             <div class="project-body">
@@ -433,10 +442,17 @@
                 </svg>
                 <p class="caption">Illustrative technical diagram — not the exact physical prototype.</p>
               </div>
-              <button class="text-btn" type="button" data-toggle="a1" data-label="View project details" aria-expanded="false" aria-controls="a1"><span class="btn-label">View project details</span><svg class="icon"><use href="#i-chevron"></use></svg></button>
+              <div class="project-actions">
+                <button class="text-btn" type="button" data-toggle="a1" data-label="View project details" aria-expanded="false" aria-controls="a1"><span class="btn-label">View project details</span><svg class="icon"><use href="#i-chevron"></use></svg></button>
+              </div>
             </div>
           </article>
 
+          <!-- =========================================================
+               PROJECT: Focus and Flex
+               👉 EDIT THIS LINE to add your live URL:
+                  href="https://your-focusandflex-url.com"
+               ========================================================= -->
           <article class="card project-card">
             <div class="project-art academic" aria-hidden="true"><span>Illustrative preview</span></div>
             <div class="project-body">
@@ -444,20 +460,87 @@
               <h3>Focus and Flex</h3>
               <p>Developed a website featuring a timer, to-do list and user login using a user ID, with the goal of supporting time management and task organisation.</p>
               <div class="card-detail" id="a2" hidden>
-                <div class="tag-row"><span class="tag">Timer</span><span class="tag">To-do list</span><span class="tag">User ID-based login</span><span class="tag">Task organisation</span></div>
+                <div class="tag-row">
+                  <span class="tag">Timer</span>
+                  <span class="tag">To-do list</span>
+                  <span class="tag">User ID-based login</span>
+                  <span class="tag">Task organisation</span>
+                </div>
                 <div class="mock-ui" aria-label="Concept demonstration of Focus and Flex interface">
-                  <div class="mock-top"><span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-title">Focus and Flex</span></div>
+                  <div class="mock-top">
+                    <span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span>
+                    <span class="mock-title">Focus and Flex</span>
+                  </div>
                   <div class="mock-body">
                     <div class="mock-timer">25:00</div>
-                    <div class="mock-list"><span>☐ Review notes</span><span>☐ Plan revision</span><span>☐ Practice questions</span></div>
+                    <div class="mock-list">
+                      <span>☐ Review notes</span>
+                      <span>☐ Plan revision</span>
+                      <span>☐ Practice questions</span>
+                    </div>
                     <div class="mock-user">User ID login · concept demo</div>
                   </div>
                 </div>
-                <p class="caption">Concept demonstration — not an actual project link or source.</p>
+                <p class="caption">Concept demonstration — replace this preview with your actual project screenshots if available.</p>
               </div>
-              <button class="text-btn" type="button" data-toggle="a2" data-label="View project details" aria-expanded="false" aria-controls="a2"><span class="btn-label">View project details</span><svg class="icon"><use href="#i-chevron"></use></svg></button>
+              <div class="project-actions">
+                <button class="text-btn" type="button" data-toggle="a2" data-label="View project details" aria-expanded="false" aria-controls="a2"><span class="btn-label">View project details</span><svg class="icon"><use href="#i-chevron"></use></svg></button>
+
+                <!-- 👇 REPLACE THIS href WITH YOUR REAL FOCUS AND FLEX URL 👇 -->
+                <a class="btn btn-small btn-primary project-link"
+                   href="https://your-focusandflex-url.com"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  <svg class="icon"><use href="#i-external"></use></svg>
+                  View Live Project
+                </a>
+              </div>
+              <p class="project-link-notice" hidden>
+                Live URL not added yet. Open <code>index.html</code>, find the Focus and Flex card, and replace <code>href="https://your-focusandflex-url.com"</code> with your actual link.
+              </p>
             </div>
           </article>
+
+          <!-- =========================================================
+               PROJECT: Cloud Daily
+               👉 EDIT THIS CARD: title, description, tags, and URL
+               ========================================================= -->
+          <article class="card project-card">
+            <div class="project-art cloud" aria-hidden="true"><span>Illustrative preview</span></div>
+            <div class="project-body">
+              <div class="tag-row">
+                <span class="tag">Cloud Project</span>
+                <!-- 👇 Add more tags here, e.g. <span class="tag">React</span> -->
+              </div>
+              <h3>Cloud Daily</h3>
+              <!-- 👇 Replace this description with what Cloud Daily does -->
+              <p>A personal cloud-based project. Replace this description with what Cloud Daily does, the problem it solves, and the technology used to build it.</p>
+              <div class="card-detail" id="a3" hidden>
+                <div class="tag-row">
+                  <span class="tag">Add technology tags</span>
+                  <span class="tag">e.g. React</span>
+                  <span class="tag">e.g. Node.js</span>
+                </div>
+                <p class="caption">Illustrative preview — replace with actual project screenshots if available.</p>
+              </div>
+              <div class="project-actions">
+                <button class="text-btn" type="button" data-toggle="a3" data-label="View project details" aria-expanded="false" aria-controls="a3"><span class="btn-label">View project details</span><svg class="icon"><use href="#i-chevron"></use></svg></button>
+
+                <!-- 👇 REPLACE THIS href WITH YOUR REAL CLOUD DAILY URL 👇 -->
+                <a class="btn btn-small btn-primary project-link"
+                   href="https://your-clouddaily-url.com"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  <svg class="icon"><use href="#i-external"></use></svg>
+                  View Live Project
+                </a>
+              </div>
+              <p class="project-link-notice" hidden>
+                Live URL not added yet. Open <code>index.html</code>, find the Cloud Daily card, and replace <code>href="https://your-clouddaily-url.com"</code> with your actual link.
+              </p>
+            </div>
+          </article>
+
         </div>
       </div>
     </section>

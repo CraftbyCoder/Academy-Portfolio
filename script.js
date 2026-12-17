@@ -286,6 +286,45 @@
   });
 
   /* -------------------------------------------------
+     Project live-link validation
+     -------------------------------------------------
+     Detects placeholder URLs and disables the button
+     with a helpful notice until a real URL is added.
+     Placeholder patterns: empty, "#", "your-", "example.com",
+     or "placeholder".
+  */
+  const PLACEHOLDER_PATTERN = /(your-|example\.com|placeholder|^-$|^#?$)/i;
+
+  $$(".project-link").forEach((link) => {
+    const href = (link.getAttribute("href") || "").trim();
+    const isPlaceholder = !href || PLACEHOLDER_PATTERN.test(href);
+
+    const container =
+      link.closest(".project-body") ||
+      link.closest(".project-card") ||
+      link.parentElement;
+
+    const notice = container ? container.querySelector(".project-link-notice") : null;
+
+    if (isPlaceholder) {
+      link.classList.add("unavailable");
+      link.setAttribute("aria-disabled", "true");
+      link.setAttribute("tabindex", "-1");
+      if (notice) notice.hidden = false;
+
+      link.addEventListener("click", (event) => {
+        event.preventDefault();
+        if (notice) notice.hidden = false;
+      });
+    } else {
+      link.classList.remove("unavailable");
+      link.removeAttribute("aria-disabled");
+      link.removeAttribute("tabindex");
+      if (notice) notice.hidden = true;
+    }
+  });
+
+  /* -------------------------------------------------
      Skills filter
      ------------------------------------------------- */
   const skillChips = $$("[data-filter]");

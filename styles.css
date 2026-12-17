@@ -349,6 +349,55 @@ main {
 }
 
 /* =========================
+   Project actions + live link
+   ========================= */
+.project-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+
+.project-actions .text-btn {
+  margin-top: 0;
+}
+
+.project-link {
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.project-link.unavailable {
+  opacity: 0.65;
+  border-style: dashed;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.project-link.unavailable:hover {
+  transform: none;
+}
+
+.project-link-notice {
+  margin: 8px 0 0;
+  color: var(--gold);
+  font-size: 0.76rem;
+  line-height: 1.45;
+  font-style: italic;
+}
+
+.project-link-notice code {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--gold) 14%, transparent);
+  color: var(--text);
+  font-style: normal;
+}
+
+/* =========================
    Loader
    ========================= */
 .loader {
@@ -804,6 +853,11 @@ main {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+/* 3-column grid for personal projects (robot + Focus and Flex + Cloud Daily) */
+.project-grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .journal-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
@@ -946,6 +1000,19 @@ main {
 .project-card {
   overflow: hidden;
   padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card .project-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.project-card .project-actions {
+  margin-top: auto;
+  padding-top: 14px;
 }
 
 .project-art {
@@ -971,6 +1038,10 @@ main {
 
 .project-art.academic {
   background: radial-gradient(circle at 50% 20%, rgba(212, 175, 115, 0.22), transparent 45%), linear-gradient(135deg, #10151d, #1a2432);
+}
+
+.project-art.cloud {
+  background: radial-gradient(circle at 40% 30%, rgba(104, 203, 231, 0.3), transparent 45%), linear-gradient(135deg, #0f1a24, #1a2a38);
 }
 
 .project-body {
@@ -1275,6 +1346,10 @@ main {
   .skill-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .project-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 720px) {
@@ -1295,6 +1370,7 @@ main {
 
   .research-grid,
   .project-grid,
+  .project-grid-3,
   .journal-grid,
   .leadership-grid,
   .skill-grid,
@@ -1331,6 +1407,17 @@ main {
   .timeline-line,
   .timeline-progress {
     left: 8px;
+  }
+
+  .project-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .project-actions .btn,
+  .project-actions .text-btn {
+    width: 100%;
+    justify-content: center;
   }
 }
 

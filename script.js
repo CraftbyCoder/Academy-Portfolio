@@ -92,7 +92,6 @@
      ------------------------------------------------- */
   const nav = $("#nav");
   const menuToggle = $("#menu-toggle");
-  const mobilePanel = $("#mobile-panel");
 
   function updateNavCompact() {
     if (!nav) return;
@@ -116,7 +115,8 @@
     });
   }
 
-  const navIds = ["home", "about", "research", "journey", "projects", "skills", "journal", "contact"];
+  // Research Journal omitted for now (re-add "journal" once the section is enabled)
+  const navIds = ["home", "about", "research", "journey", "projects", "skills", "contact"];
   const navLinks = $$(".nav-link, .mobile-link");
 
   if ("IntersectionObserver" in window) {
@@ -287,12 +287,7 @@
 
   /* -------------------------------------------------
      Project live-link validation
-     -------------------------------------------------
-     Detects placeholder URLs and disables the button
-     with a helpful notice until a real URL is added.
-     Placeholder patterns: empty, "#", "your-", "example.com",
-     or "placeholder".
-  */
+     ------------------------------------------------- */
   const PLACEHOLDER_PATTERN = /(your-|example\.com|placeholder|^-$|^#?$)/i;
 
   $$(".project-link").forEach((link) => {
@@ -349,7 +344,7 @@
   }
 
   /* -------------------------------------------------
-     Journal search + category filter
+     Journal search + category filter (safe no-op if section hidden)
      ------------------------------------------------- */
   const journalSearch = $("#journal-search");
   const journalChips = $$("[data-journal]");

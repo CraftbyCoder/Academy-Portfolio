@@ -158,6 +158,7 @@ main {
 .section {
   position: relative;
   padding: clamp(72px, 9vw, 140px) 0;
+  scroll-margin-top: 96px;
 }
 
 .eyebrow {
@@ -625,7 +626,8 @@ main {
   min-height: 100svh;
   display: grid;
   align-items: center;
-  padding-top: 120px;
+  padding-top: 140px;
+  padding-bottom: 80px;
 }
 
 .hero-grid {
@@ -853,7 +855,6 @@ main {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
-/* 3-column grid for personal projects (robot + Focus and Flex + Cloud Daily) */
 .project-grid-3 {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
@@ -1338,8 +1339,13 @@ main {
     grid-template-columns: 1fr;
   }
 
+  /* Give generous top padding on mobile/tablet so hero text clears the fixed navbar */
+  .section.hero,
   .hero {
-    padding-top: 100px;
+    padding-top: 150px;
+    padding-bottom: 72px;
+    min-height: auto;
+    align-items: start;
   }
 
   .research-grid,
@@ -1355,6 +1361,13 @@ main {
 @media (max-width: 720px) {
   .section {
     padding: 64px 0;
+  }
+
+  /* Must come AFTER .section so .hero keeps its larger top padding */
+  .section.hero,
+  .hero {
+    padding-top: 160px;
+    padding-bottom: 72px;
   }
 
   .research-visual {
